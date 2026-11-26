@@ -1,16 +1,27 @@
-## Hi there 👋
+# Bonjour, je suis Hiba MEGUEBLI 👋
 
-<!--
-**hibamokbali/hibamokbali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en 3e année de Licence en Technologies de l'Informatique (DSI) à l'ISET Charguia, en développement full-stack.
+Je conçois des applications intuitives, accessibles et sécurisées, auxquelles on peut faire confiance.
 
-Here are some ideas to get you started:
+🎯 **À la recherche d'un stage PFE en développement full-stack à partir de janvier 2027.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies
+- **Front-end :** Angular, TypeScript, HTML, CSS
+- **Back-end :** Spring Boot (Java), Laravel, Symfony, Node.js / Express
+- **Bases de données :** PostgreSQL, MySQL, MongoDB
+- **DevOps et outils :** Git, GitHub Actions, Azure, Postman, Jira
+- **Conception :** UML, Figma, Balsamiq
+- **Méthode :** Scrum
+
+## 🚀 Projets
+- **SafeCare** : plateforme de garde d'enfants et d'animaux (Angular, Spring Boot, PostgreSQL), en cours
+- **[SafeNanny](https://github.com/hibamokbali/safenanny)** : mise en relation parents et baby-sitters (Angular, Spring Boot, PostgreSQL, Leaflet)
+- **Location de voitures** : application web 4 tiers (Angular, Spring Boot, PostgreSQL)
+- **MedRdv** : plateforme de rendez-vous médical en architecture SOA (Symfony, Java, ESB), en cours
+- **Delivery App** : responsable DevOps (Azure, GitHub Actions)
+
+## 📜 Certification et certificats
+Scrum Fundamentals Certified (SFC) · SQL Basic et Advanced (HackerRank) · AI Fluency (Anthropic) · Introduction to Figma (Simplilearn)
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/hiba-meguebli-dev) · hibameguebli@gmail.com
