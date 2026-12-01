@@ -18,7 +18,8 @@ Je conçois des applications intuitives, accessibles et sécurisées, auxquelles
 - **[SafeNanny](https://github.com/hibamokbali/safenanny)** : mise en relation parents et baby-sitters (Angular, Spring Boot, PostgreSQL, Leaflet)
 - **Location de voitures** : application web 4 tiers (Angular, Spring Boot, PostgreSQL)
 - **MedRdv** : plateforme de rendez-vous médical en architecture SOA (Symfony, Java, ESB), en cours
-- **Delivery App** : responsable DevOps (Azure, GitHub Actions)
+- **[Food Corner](https://github.com/dsi-groupe2-delivery-app/delivery_App)** : application de commande et de livraison de repas en équipe de 7, architecture en couches (Angular, Node.js / Express, MongoDB) ; développement et rôle DevOps (Azure, GitHub Actions)
+- **[Stock Manager](https://github.com/hibamokbali/gestion-stock-laravel)** : application de gestion de stock réalisée pendant mon stage à l'ENA (Laravel, MySQL, PDF)
 
 ## 📜 Certification et certificats
 Scrum Fundamentals Certified (SFC) · SQL Basic et Advanced (HackerRank) · AI Fluency (Anthropic) · Introduction to Figma (Simplilearn)
