@@ -14,10 +14,10 @@ Je conçois des applications intuitives, accessibles et sécurisées, auxquelles
 - **Méthode :** Scrum
 
 ## 🚀 Projets
-- **SafeCare** : plateforme de garde d'enfants et d'animaux (Angular, Spring Boot, PostgreSQL), en cours
+- **[SafeCare](https://github.com/hibamokbali/SafeCare)** : plateforme de garde d'enfants et d'animaux (Angular, Spring Boot, PostgreSQL), en cours
 - **[SafeNanny](https://github.com/hibamokbali/safenanny)** : mise en relation parents et baby-sitters (Angular, Spring Boot, PostgreSQL, Leaflet)
-- **Location de voitures** : application web 4 tiers (Angular, Spring Boot, PostgreSQL)
-- **MedRdv** : plateforme de rendez-vous médical en architecture SOA (Symfony, Java, ESB), en cours
+- **[Location de voitures](https://github.com/hibamokbali/location-voitures)** : application web 4 tiers (Angular, Spring Boot, PostgreSQL)
+- **[MedRdv](https://github.com/hibamokbali/MedRdv)** : plateforme de rendez-vous médical en architecture SOA (Symfony, Java, ESB), en cours
 - **[Food Corner](https://github.com/dsi-groupe2-delivery-app/delivery_App)** : application de commande et de livraison de repas en équipe de 7, architecture en couches (Angular, Node.js / Express, MongoDB) ; développement et rôle DevOps (Azure, GitHub Actions)
 - **[Stock Manager](https://github.com/hibamokbali/gestion-stock-laravel)** : application de gestion de stock réalisée pendant mon stage à l'ENA (Laravel, MySQL, PDF)
 
